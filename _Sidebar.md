@@ -1,4 +1,5 @@
 # Table of Contents
+* [Home](https://github.com/TinoTano/Gang_Wars)
 * **Guide**
  * [[Game Background]]
  * [[How to Play]]
