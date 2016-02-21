@@ -1,6 +1,6 @@
 ![](http://i66.tinypic.com/jgie6s.png)
 
-### How to
+### How to Play
 
 This is a text-based game, so you will have to **write** all your moves and actions.
 
