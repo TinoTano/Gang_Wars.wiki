@@ -1,3 +1,5 @@
+![](http://i66.tinypic.com/jgie6s.png)
+
 ### Game Background
 
 **Gang wars** is a text-based game where 2 gangs from the opposite side of the city (East side and West side) are fighting each other to rule the city.
