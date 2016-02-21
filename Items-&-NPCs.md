@@ -1,3 +1,7 @@
+![](http://i66.tinypic.com/jgie6s.png)
+
+### Items & NPCs
+
 * **Items:**
  * **Weapons:**
     * Guns
