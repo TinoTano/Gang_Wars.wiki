@@ -2,6 +2,6 @@
 
 Welcome to **Gang Wars** Wiki! 
 
-Visit the Game [Page](http://tinotano.github.io/Gang_Wars/)! 
+Visit the [Game Page](http://tinotano.github.io/Gang_Wars/)! 
 
 
