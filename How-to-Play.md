@@ -17,6 +17,7 @@ This is a text-based game, so you will have to **write** all your moves and acti
     * sw -- Go to the South-West area
     * u -- Go up
     * d -- Go down
+    * q -- quit game
 
 * **Actions Commands:**
  * **Keys:**
